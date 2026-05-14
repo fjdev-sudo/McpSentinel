@@ -1,3 +1,28 @@
-/.claude
-/CLAUDE.md
-/verify_task1.py
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Generated
+audit.jsonl
+results/
+sentinel.toml
+
+# Claude Code
+.claude/

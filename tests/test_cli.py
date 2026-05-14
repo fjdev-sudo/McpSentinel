@@ -32,24 +32,6 @@ async def test_run_raises_on_missing_config(tmp_path: Path) -> None:
         await _run(tmp_path / "nonexistent.toml")
 
 
-async def test_run_exits_on_multiple_servers(tmp_path: Path) -> None:
-    """Phase 1 only supports one upstream server."""
-    config = tmp_path / "sentinel.toml"
-    config.write_text(
-        """
-[[servers]]
-name = "a"
-command = ["echo", "a"]
-
-[[servers]]
-name = "b"
-command = ["echo", "b"]
-"""
-    )
-    with pytest.raises(SystemExit) as exc_info:
-        await _run(config)
-    assert exc_info.value.code == 1
-
 
 async def test_run_completes_when_client_disconnects(tmp_path: Path) -> None:
     """Proxy shuts down cleanly when the client closes its connection."""

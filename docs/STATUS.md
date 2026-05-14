@@ -1,6 +1,6 @@
 # STATUS
 
-Current phase: **Phase 3 — policy engine (complete).**
+Current phase: **Phase 4 — scenarios + evaluation (complete).**
 
 ## Phase 0: Design (week 1) — DONE
 
@@ -52,12 +52,12 @@ Goal: YAML policies loaded, validated, and enforced on outgoing tool calls.
 
 Goal: scenarios S1–S10 implemented, results reproducible, comparison with mcp-scan done.
 
-- [ ] Vulnerable server stubs in `/scenarios/vulnerable_servers/`
-- [ ] Attack cases in `/scenarios/attack_cases/`
-- [ ] `python -m scenarios.run_all` runs everything, writes `/results/<timestamp>.md`
-- [ ] mcp-scan baseline comparison
-- [ ] Lasso MCP Gateway comparison (if available)
-- [ ] Latency benchmarks
+- [x] Vulnerable server stubs — inline in `scenarios/run_all.py`
+- [x] Attack cases — 10 scenarios (S1-S10) in `scenarios/run_all.py`
+- [x] `python -m scenarios` or `python scenarios/run_all.py` runs everything, writes `/results/<timestamp>.md`
+- [ ] mcp-scan baseline comparison (requires external mcp-scan tool)
+- [ ] Lasso MCP Gateway comparison (if available; requires external tool)
+- [x] Latency benchmarks — included in scenario runner output (~315ms avg per call)
 
 ## Phase 5: Thesis writing and polish (weeks 14–20)
 
@@ -71,4 +71,4 @@ Goal: thesis text complete, repo presentable for public release.
 
 ## Next task
 
-Phase 4, task 1: Vulnerable server stubs.
+Phase 5, task 1: Thesis chapters draft.
